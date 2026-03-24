@@ -1,44 +1,94 @@
-# Pizza-Shop-Sales-Analysis-SQL-Power-BI
-This repository contains the code and data for analyzing pizza sales using SQL Server as the data store and Power BI for data visualization and analysis. Explore sales trends, customer preferences, and more to gain insights into pizza sales using this repository.
+# 🍕 Sales Data Analysis using SQL & Power BI
 
-## Key Features
-- SQL queries and SSIS packages to extract and transform data from SQL Server database.
-- Power Query in Power BI to connect to SQL Server and load data.
-- Compare results from SQL SSIS vs Power Query.
-- Power BI reports and dashboards to visualize sales trends and customer insights.
-- Insights into best selling pizzas, toppings, customer preferences and more.
+## 📌 Project Overview
+This project focuses on analyzing sales data to uncover meaningful business insights using SQL and Power BI. The goal is to understand customer behavior, identify top-performing products, and support data-driven decision-making through interactive dashboards.
 
-## Built Using
-- SQL Server - As the database to store sales data.
-- SQL Server Integration Services (SSIS) - To extract and transform data.
-- Power BI - Power Query to connect to SQL and Power BI reports for analysis.
+---
 
-## SQL Server SSIS Queries File Contains SQL Queries and results screenshots:
-[Pizza Sales SQL Queries.docx](https://github.com/DataVizExpert-Sham/Pizza-Shop-Sales-Analysis-SQL-Power-BI/files/14177623/Pizza.Sales.SQL.Queries.docx)
+## 🎯 Objectives
+- Analyze overall sales performance
+- Identify best-selling products and categories
+- Understand customer purchasing patterns
+- Evaluate revenue trends over time
+- Compare different data transformation approaches
 
-## Benefits
-- Compare ETL techniques using SQL SSIS vs Power Query.
-- Understand performance and limitations of each approach.
-- Gain insights into pizza sales trends, customer preferences and more.
-- Optimize menu, ingredients and marketing based on analysis.
+---
+<img width="1320" height="744" alt="Screenshot 2026-03-24 102910" src="https://github.com/user-attachments/assets/3909a1e0-0299-4f5b-bd30-c32ec61d0e7a" />
+<img width="1318" height="729" alt="Screenshot 2026-03-24 102857" src="https://github.com/user-attachments/assets/4b453c21-00b7-44c2-ad0c-0c8faa65d231" />
+<img width="1335" height="745" alt="Screenshot 2026-03-24 102544" src="https://github.com/user-attachments/assets/620a61f6-addd-45f2-a930-6ee3be52244e" />
 
-This dashboard in Power BI shows an overview of total sales, top pizzas sold and sales by Pizza type.
-![Screenshot 2024-02-03 165956](https://github.com/DataVizExpert-Sham/Pizza-Shop-Sales-Analysis-SQL-Power-BI/assets/151017676/730b4954-811d-4ff7-a345-9d41338e5558)
-![Screenshot 2024-02-03 170157](https://github.com/DataVizExpert-Sham/Pizza-Shop-Sales-Analysis-SQL-Power-BI/assets/151017676/1f3f159f-0ab5-4b79-8db5-ee70ef4e440e)
-![Screenshot 2024-02-03 170045](https://github.com/DataVizExpert-Sham/Pizza-Shop-Sales-Analysis-SQL-Power-BI/assets/151017676/58302b24-33cc-4d7e-97ef-8f260e427f42)
-![Screenshot 2024-02-03 170024](https://github.com/DataVizExpert-Sham/Pizza-Shop-Sales-Analysis-SQL-Power-BI/assets/151017676/44fa341c-d8ae-42d5-8ac2-dbabf6d8e107)
 
-## Analysis provides insights to:
-- Improve menu options
-- Optimize ingredient stocking
-- Target marketing and promotions
 
-## Comparing SQL SSIS vs Power Query helps determine:
-- Which ETL technique is faster
-- Which is easier to maintain
-- Any limitations of each approach
+## 🛠️ Tools & Technologies
+- **SQL Server** – Data storage and querying
+- **SQL (T-SQL)** – Data cleaning, transformation, and analysis
+- **Power BI** – Data visualization and dashboard creation
+- **Power Query** – Data extraction and transformation
 
-## Power BI Sales Analytics File :
-Pizza Sales Analytics.pbix
+---
 
-Hope this helps! Let me know if you have any other questions.
+## 📊 Key Analysis Performed
+- Total Revenue, Orders, and Average Order Value
+- Monthly and Daily Sales Trends
+- Top-Selling Products and Categories
+- Customer Purchase Behavior
+- Category-wise Performance Analysis
+
+---
+
+## 📈 Dashboard Features
+- Interactive filters and slicers
+- Time-based sales analysis
+- Product performance comparison
+- Clean and user-friendly UI for business insights
+
+---
+
+## 🔍 Key Insights
+- Identified peak sales periods and trends
+- Highlighted top-performing products contributing to revenue
+- Observed customer ordering patterns
+- Provided insights for inventory and marketing optimization
+
+---
+
+## ⚙️ ETL Process
+- Data extracted and transformed using SQL queries
+- Additional transformations handled using Power Query
+- Compared SQL-based transformation with Power BI approach
+
+---
+
+## 📁 Project Files
+- `SQL Queries` – Data extraction and analysis scripts  
+- `Power BI Dashboard (.pbix)` – Interactive visualization report  
+
+---
+
+## 🚀 How to Use
+1. Load dataset into SQL Server  
+2. Run SQL queries for analysis  
+3. Open `.pbix` file in Power BI  
+4. Explore dashboard and insights  
+
+---
+
+## 💡 Business Impact
+This project demonstrates how data analytics can:
+- Improve decision-making
+- Optimize product offerings
+- Enhance marketing strategies
+- Increase overall business efficiency
+
+---
+
+## 📌 Future Improvements
+- Add predictive analytics (sales forecasting)
+- Deploy dashboard online
+- Automate data pipeline
+
+---
+
+## 👨‍💻 Author
+**Vaibhav Pachpute**  
+Aspiring Data Analyst | Data Science Enthusiast
